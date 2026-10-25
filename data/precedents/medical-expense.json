@@ -916,5 +916,293 @@
     "gist": "醫療費用 137,400 元",
     "source": "臺灣士林地方法院 112 年度 家繼簡 字第 28 號",
     "scrapedAt": "2026-07-17T06:50:59.436Z"
+  },
+  {
+    "id": "tw-medical_expense-115-115245",
+    "caseNo": "115 年度 簡上 字第 245 號",
+    "court": "臺灣新北地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "一、原判決關於命上訴人應給付被上訴人超過新臺幣70,421元本息部分，及該部分假執行之宣告，暨訴訟費用之裁判均廢棄。二、上開廢棄部分，被上訴人在第一審之訴及假執行之聲請均駁回。三、其餘上訴駁回。四、第一、二審訴訟費用由被上訴人負擔2分之1，",
+    "amount": 13263,
+    "totalAward": 70421,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 13,263 元",
+    "source": "臺灣新北地方法院 115 年度 簡上 字第 245 號",
+    "scrapedAt": "2026-10-25T07:03:17.341Z"
+  },
+  {
+    "id": "tw-medical_expense-115-115139",
+    "caseNo": "115 年度 簡上 字第 139 號",
+    "court": "臺灣新北地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由壹、程序部分：按不變更訴訟標的，而補充或更正事實上或法律上之陳述者，非為訴之變更或追加，民事訴訟法第256條定有明文。本件上訴人上訴聲明原為：一、原判決不利於上訴人部分廢棄。二、被上訴人等應連",
+    "amount": 295129,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 295,129 元",
+    "source": "臺灣新北地方法院 115 年度 簡上 字第 139 號",
+    "scrapedAt": "2026-10-25T07:03:17.866Z"
+  },
+  {
+    "id": "tw-medical_expense-115-11537",
+    "caseNo": "115 年度 簡上 字第 37 號",
+    "court": "臺灣花蓮地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "一、原判決關於命上訴人連帶給付被上訴人逾新臺幣366,076元，及自民國113年10月15日起至清償日止，按週年利率百分之5計算之利息，暨該部分訴訟費用、假執行宣告之裁判均廢棄。二、上開廢棄部分，被上訴人在第一審之訴及假執行之聲請均駁回。三",
+    "amount": 17965,
+    "totalAward": 366076,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 17,965 元",
+    "source": "臺灣花蓮地方法院 115 年度 簡上 字第 37 號",
+    "scrapedAt": "2026-10-25T07:03:20.412Z"
+  },
+  {
+    "id": "tw-medical_expense-115-115457",
+    "caseNo": "115 年度 基簡 字第 457 號",
+    "court": "臺灣基隆地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "被告給付原告新臺幣貳拾柒萬柒仟陸佰柒拾肆元，及自民國一百一十五年四月九日起至清償日止，按週年利率百分之五計算之利息。原告其餘之訴駁回。訴訟費用由被告負擔其中百分之四十二，餘由原告負擔。本判決第一項得假執行。但被告如以新臺幣貳拾柒萬柒仟陸佰柒",
+    "amount": 114321,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 114,321 元",
+    "source": "臺灣基隆地方法院 115 年度 基簡 字第 457 號",
+    "scrapedAt": "2026-10-25T07:03:22.766Z"
+  },
+  {
+    "id": "tw-medical_expense-115-115567",
+    "caseNo": "115 年度 家補 字第 567 號",
+    "court": "KSYU（未知代碼）",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "醫療費用 119,163 元",
+    "amount": 119163,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 119,163 元",
+    "source": "KSYU（未知代碼） 115 年度 家補 字第 567 號",
+    "scrapedAt": "2026-10-25T07:03:24.854Z"
+  },
+  {
+    "id": "tw-medical_expense-114-1144",
+    "caseNo": "114 年度 原簡上 字第 4 號",
+    "court": "臺灣花蓮地方法院",
+    "year": 2025,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由一、上訴人起訴主張：被上訴人林欽順於民國111年7月14日上午11時37分許，駕駛其雇主即被上訴人李欣榮所有之車牌號碼000-0000號自用小貨車（下稱系爭小貨車），沿花蓮縣花蓮市（下同）信義",
+    "amount": 453645,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 453,645 元",
+    "source": "臺灣花蓮地方法院 114 年度 原簡上 字第 4 號",
+    "scrapedAt": "2026-10-25T07:03:25.796Z"
+  },
+  {
+    "id": "tw-medical_expense-115-115355",
+    "caseNo": "115 年度 基簡 字第 355 號",
+    "court": "臺灣基隆地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "被告應給付原告新臺幣壹拾肆萬玖仟捌佰伍拾玖元，及自民國114年12月10日起至清償日止，按年息百分之五計算之利息。訴訟費用新臺幣貳仟壹佰伍拾元由被告負擔，並應加給自本判決確定翌日起至清償日止，按年息百分之五計算之利息。本判決第一項得假執行。",
+    "amount": 499530,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 499,530 元",
+    "source": "臺灣基隆地方法院 115 年度 基簡 字第 355 號",
+    "scrapedAt": "2026-10-25T07:03:28.308Z"
+  },
+  {
+    "id": "tw-medical_expense-115-11545",
+    "caseNo": "115 年度 簡上 字第 45 號",
+    "court": "臺灣新竹地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "一、原判決關於命上訴人給付被上訴人超過新臺幣（下同）貳拾柒萬肆仟柒佰壹拾玖元，及自民國（下同）一一四年六月十七日起至清償日止，按年息百分之五計算之利息部分，及該部分假執行之宣告，暨訴訟費用之裁判，均廢棄。二、上開廢棄部分，被上訴人在第一審之",
+    "amount": 57181,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 57,181 元",
+    "source": "臺灣新竹地方法院 115 年度 簡上 字第 45 號",
+    "scrapedAt": "2026-10-25T07:03:32.708Z"
+  },
+  {
+    "id": "tw-medical_expense-114-114627",
+    "caseNo": "114 年度 竹簡 字第 627 號",
+    "court": "臺灣新竹地方法院",
+    "year": 2025,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "被告應給付原告李○寶新臺幣（下同）567,636元，及自民國114年2月20日起至清償日止，按週年利率百分之5計算之利息。被告應給付原告李○祥793,085元，及自114年2月20日起至清償日止，按週年利率百分之5計算之利息。被告應給付原告",
+    "amount": 80000,
+    "totalAward": 793085,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 80,000 元",
+    "source": "臺灣新竹地方法院 114 年度 竹簡 字第 627 號",
+    "scrapedAt": "2026-10-25T07:03:33.250Z"
+  },
+  {
+    "id": "tw-medical_expense-114-114184",
+    "caseNo": "114 年度 簡上 字第 184 號",
+    "court": "臺灣臺中地方法院",
+    "year": 2025,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "原判決關於駁回上訴人後開第二項之訴部分，及訴訟費用之裁判均廢棄。上開廢棄部分，被上訴人應再給付上訴人新臺幣121萬5,721元，及自民國113年1月19日起至清償日止，按年息百分之5計算之利息。其餘上訴駁回。第一（除確定部分外）、二審訴訟費",
+    "amount": 20662,
+    "totalAward": 5721,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 20,662 元",
+    "source": "臺灣臺中地方法院 114 年度 簡上 字第 184 號",
+    "scrapedAt": "2026-10-25T07:03:34.354Z"
+  },
+  {
+    "id": "tw-medical_expense-113-113100",
+    "caseNo": "113 年度 簡上 字第 100 號",
+    "court": "臺灣新北地方法院",
+    "year": 2024,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由一、上訴人主張：被上訴人林永薇（下逕稱姓名）於民國109年5月5日14時42分許，駕駛車牌號碼000-0000號自用小客車，沿新北市林口區文化二路1段68巷往麗林國小方向行駛，本應注意車前狀況",
+    "amount": 63217,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 63,217 元",
+    "source": "臺灣新北地方法院 113 年度 簡上 字第 100 號",
+    "scrapedAt": "2026-10-25T07:03:43.361Z"
+  },
+  {
+    "id": "tw-medical_expense-115-11530",
+    "caseNo": "115 年度 重上 字第 30 號",
+    "court": "KSHV（未知代碼）",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "原判決關於命明良工程行給付超過新臺幣壹佰零玖萬伍仟捌佰貳拾陸元本息，及該部分假執行之宣告，暨訴訟費用（除確定部分外）之裁判均廢棄。上開廢棄部分，李勛傑在第一審之訴及假執行之聲請均駁回。明良工程行其餘上訴駁回。李勛傑之上訴駁回。第一（除確定部",
+    "amount": 33667,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 33,667 元",
+    "source": "KSHV（未知代碼） 115 年度 重上 字第 30 號",
+    "scrapedAt": "2026-10-25T07:05:03.960Z"
+  },
+  {
+    "id": "tw-medical_expense-113-113768",
+    "caseNo": "113 年度 訴 字第 768 號",
+    "court": "臺灣嘉義地方法院",
+    "year": 2024,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "壹、本訴部分：一、確認被告所持本院113年度司促字第1431號支付命令於超過「新臺幣118,437元，及自民國113年3月5日起至清償日止，按年息5%計算之利息及督促程序費用新臺幣500元」之債權不存在。二、本院113年度司執字第25188",
+    "amount": 208678,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 208,678 元",
+    "source": "臺灣嘉義地方法院 113 年度 訴 字第 768 號",
+    "scrapedAt": "2026-10-25T07:05:06.224Z"
+  },
+  {
+    "id": "tw-medical_expense-115-1151",
+    "caseNo": "115 年度 簡上 字第 1 號",
+    "court": "臺灣宜蘭地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由壹、程序部分：本件被上訴人經合法通知，未於言詞辯論期日到場，核無民事訴訟法第386條所列各款情形，爰依上訴人之聲請，由其一造辯論而為判決。貳、實體部分：ㄧ、本訴部分：㈠被上訴人主張：被上訴人於",
+    "amount": 10989,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 10,989 元",
+    "source": "臺灣宜蘭地方法院 115 年度 簡上 字第 1 號",
+    "scrapedAt": "2026-10-25T07:05:07.381Z"
+  },
+  {
+    "id": "tw-medical_expense-115-11582",
+    "caseNo": "115 年度 簡上 字第 82 號",
+    "court": "臺灣橋頭地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由一、上訴人主張：被上訴人於民國112年8月26日晚上9時45分許，駕駛車號000-0000號營業用小客車，自高雄市○○區○○路○段00號旁之空地貿然起駛切入慢車道，致騎乘車號000-0000號",
+    "amount": 50755,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 50,755 元",
+    "source": "臺灣橋頭地方法院 115 年度 簡上 字第 82 號",
+    "scrapedAt": "2026-10-25T07:05:07.937Z"
+  },
+  {
+    "id": "tw-medical_expense-114-114541",
+    "caseNo": "114 年度 基簡 字第 541 號",
+    "court": "臺灣基隆地方法院",
+    "year": 2025,
+    "category": "minor_injury",
+    "chain": "medical_expense",
+    "facts": "被告應給付原告新臺幣貳拾貳萬貳仟玖佰伍拾玖元，及自民國113年11月2日起至清償日止，按年息百分之五計算之利息。原告其餘之訴駁回。本判決第一項得假執行。但被告如以新臺幣貳拾貳萬貳仟玖佰伍拾玖元為原告預供擔保，得免為假執行。原告其餘假執行之聲",
+    "amount": 93816,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "醫療費用 93,816 元",
+    "source": "臺灣基隆地方法院 114 年度 基簡 字第 541 號",
+    "scrapedAt": "2026-10-25T07:05:27.416Z"
   }
 ]

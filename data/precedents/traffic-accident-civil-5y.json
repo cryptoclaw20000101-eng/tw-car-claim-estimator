@@ -20,7 +20,7 @@
   {
     "id": "tw-traffic_accident_civil_5y-115-1154",
     "caseNo": "115 年度 簡上 字第 4 號",
-    "court": "CTDV（未知代碼）",
+    "court": "臺灣橋頭地方法院",
     "year": 2026,
     "category": "minor_injury",
     "chain": "traffic_accident_civil_5y",
@@ -32,7 +32,7 @@
       "defendant": 100
     },
     "gist": "5 年內民事車禍 97,229 元",
-    "source": "CTDV（未知代碼） 115 年度 簡上 字第 4 號",
+    "source": "臺灣橋頭地方法院 115 年度 簡上 字第 4 號",
     "scrapedAt": "2026-07-17T06:58:48.135Z"
   },
   {
@@ -110,7 +110,7 @@
   {
     "id": "tw-traffic_accident_civil_5y-115-115202",
     "caseNo": "115 年度 竹簡 字第 202 號",
-    "court": "SCDV（未知代碼）",
+    "court": "臺灣新竹地方法院",
     "year": 2026,
     "category": "minor_injury",
     "chain": "traffic_accident_civil_5y",
@@ -122,7 +122,7 @@
       "defendant": 100
     },
     "gist": "5 年內民事車禍 186,111 元",
-    "source": "SCDV（未知代碼） 115 年度 竹簡 字第 202 號",
+    "source": "臺灣新竹地方法院 115 年度 竹簡 字第 202 號",
     "scrapedAt": "2026-07-17T06:58:53.769Z"
   },
   {
@@ -196,5 +196,275 @@
     "gist": "5 年內民事車禍 19,428 元",
     "source": "臺灣苗栗地方法院 115 年度 苗小 字第 309 號",
     "scrapedAt": "2026-07-17T06:59:04.455Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-115245",
+    "caseNo": "115 年度 簡上 字第 245 號",
+    "court": "臺灣新北地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "一、原判決關於命上訴人應給付被上訴人超過新臺幣70,421元本息部分，及該部分假執行之宣告，暨訴訟費用之裁判均廢棄。二、上開廢棄部分，被上訴人在第一審之訴及假執行之聲請均駁回。三、其餘上訴駁回。四、第一、二審訴訟費用由被上訴人負擔2分之1，",
+    "amount": 70421,
+    "totalAward": 70421,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 70,421 元",
+    "source": "臺灣新北地方法院 115 年度 簡上 字第 245 號",
+    "scrapedAt": "2026-10-25T07:12:25.823Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-115139",
+    "caseNo": "115 年度 簡上 字第 139 號",
+    "court": "臺灣新北地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由壹、程序部分：按不變更訴訟標的，而補充或更正事實上或法律上之陳述者，非為訴之變更或追加，民事訴訟法第256條定有明文。本件上訴人上訴聲明原為：一、原判決不利於上訴人部分廢棄。二、被上訴人等應連",
+    "amount": 1000000,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 1,000,000 元",
+    "source": "臺灣新北地方法院 115 年度 簡上 字第 139 號",
+    "scrapedAt": "2026-10-25T07:12:26.425Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-11541",
+    "caseNo": "115 年度 簡上 字第 41 號",
+    "court": "臺灣花蓮地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由一、㈠上訴人(原審原告)起訴主張，被上訴人(原審被告)於114年6月8日17時27分，在花蓮縣○○市○○路000○0號附近，駕駛車號000-0000號自小客車，在華西路西向車道上追撞原告所駕駛",
+    "amount": 218377,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 218,377 元",
+    "source": "臺灣花蓮地方法院 115 年度 簡上 字第 41 號",
+    "scrapedAt": "2026-10-25T07:12:28.476Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-11537",
+    "caseNo": "115 年度 簡上 字第 37 號",
+    "court": "臺灣花蓮地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "一、原判決關於命上訴人連帶給付被上訴人逾新臺幣366,076元，及自民國113年10月15日起至清償日止，按週年利率百分之5計算之利息，暨該部分訴訟費用、假執行宣告之裁判均廢棄。二、上開廢棄部分，被上訴人在第一審之訴及假執行之聲請均駁回。三",
+    "amount": 366076,
+    "totalAward": 366076,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 366,076 元",
+    "source": "臺灣花蓮地方法院 115 年度 簡上 字第 37 號",
+    "scrapedAt": "2026-10-25T07:12:28.999Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-115269",
+    "caseNo": "115 年度 簡上 字第 269 號",
+    "court": "臺灣新北地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由一、被上訴人主張：㈠上訴人於民國113年9月18日22時25分許，騎乘車牌號碼000-0000號普通重型機車，沿新北市三重區三和路2段行駛，嗣於同日22時26分許，行經三和路2段與同區長安街之",
+    "amount": 20000,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 20,000 元",
+    "source": "臺灣新北地方法院 115 年度 簡上 字第 269 號",
+    "scrapedAt": "2026-10-25T07:12:29.652Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-115457",
+    "caseNo": "115 年度 基簡 字第 457 號",
+    "court": "臺灣基隆地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "被告給付原告新臺幣貳拾柒萬柒仟陸佰柒拾肆元，及自民國一百一十五年四月九日起至清償日止，按週年利率百分之五計算之利息。原告其餘之訴駁回。訴訟費用由被告負擔其中百分之四十二，餘由原告負擔。本判決第一項得假執行。但被告如以新臺幣貳拾柒萬柒仟陸佰柒",
+    "amount": 80078,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 80,078 元",
+    "source": "臺灣基隆地方法院 115 年度 基簡 字第 457 號",
+    "scrapedAt": "2026-10-25T07:12:30.993Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-114-1144",
+    "caseNo": "114 年度 原簡上 字第 4 號",
+    "court": "臺灣花蓮地方法院",
+    "year": 2025,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由一、上訴人起訴主張：被上訴人林欽順於民國111年7月14日上午11時37分許，駕駛其雇主即被上訴人李欣榮所有之車牌號碼000-0000號自用小貨車（下稱系爭小貨車），沿花蓮縣花蓮市（下同）信義",
+    "amount": 500000,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 500,000 元",
+    "source": "臺灣花蓮地方法院 114 年度 原簡上 字第 4 號",
+    "scrapedAt": "2026-10-25T07:12:33.194Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-113-113431",
+    "caseNo": "113 年度 簡上 字第 431 號",
+    "court": "臺灣臺北地方法院",
+    "year": 2024,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由一、被上訴人主張：上訴人前於民國110年5月29日上午11時9分許駕駛車牌號碼000-0000號自用小客車（下稱C車），沿臺北市大安區市民大道4段由西往東行駛於第1車道，行經市○○道0段000",
+    "amount": 250000,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 250,000 元",
+    "source": "臺灣臺北地方法院 113 年度 簡上 字第 431 號",
+    "scrapedAt": "2026-10-25T07:12:34.112Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-114-114132",
+    "caseNo": "114 年度 簡上 字第 132 號",
+    "court": "臺灣嘉義地方法院",
+    "year": 2025,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "上訴駁回。第二審訴訟費用及參加訴訟費用均由上訴人負擔。事實及理由壹、程序方面按就兩造之訴訟有法律上利害關係之第三人，為輔助一造起見，於該訴訟繫屬中，得為參加。民事訴訟法第58條第1項定有明文。查參加人明台產物保險股份有限公司台南分公司（下稱",
+    "amount": 1211487,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 1,211,487 元",
+    "source": "臺灣嘉義地方法院 114 年度 簡上 字第 132 號",
+    "scrapedAt": "2026-10-25T07:12:34.655Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-11569",
+    "caseNo": "115 年度 上 字第 69 號",
+    "court": "TPHV（未知代碼）",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "一、原判決關於駁回上訴人後開第二項之訴部分，及訴訟費用（除確定部分外）之裁判均廢棄。二、被上訴人應再給付上訴人新臺幣五十四萬五千元，及自民國一一三年一月二十六日起至清償日止，按週年利率百分之五計算之利息。三、其餘上訴駁回。四、第一（除確定部",
+    "amount": 10000,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 10,000 元",
+    "source": "TPHV（未知代碼） 115 年度 上 字第 69 號",
+    "scrapedAt": "2026-10-25T07:12:35.971Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-115510",
+    "caseNo": "115 年度 苗小 字第 510 號",
+    "court": "臺灣苗栗地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "被告應給付原告新臺幣14,900元，及自民國115年9月8日起至清償日止，按年息5％計算之利息。訴訟費用由被告負擔。被告應給付原告之訴訟費用額確定為新臺幣1,500元，及自本判決確定之翌日起至清償日止，按年息5％計算之利息。本判決得假執行。",
+    "amount": 14900,
+    "totalAward": 14900,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 14,900 元",
+    "source": "臺灣苗栗地方法院 115 年度 苗小 字第 510 號",
+    "scrapedAt": "2026-10-25T07:12:40.726Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-115608",
+    "caseNo": "115 年度 竹小 字第 608 號",
+    "court": "臺灣新竹地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "被告應給付原告新臺幣（下同）28,932元，及自民國115年5月5日起至清償日止，按週年利率百分之5計算之利息。訴訟費用1,500元由被告負擔，及自本判決確定之翌日起至清償日止，加給按週年利率百分之5計算之利息。本判決得假執行。理由要領一、",
+    "amount": 28932,
+    "totalAward": 28932,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 28,932 元",
+    "source": "臺灣新竹地方法院 115 年度 竹小 字第 608 號",
+    "scrapedAt": "2026-10-25T07:12:42.007Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-115537",
+    "caseNo": "115 年度 苗簡 字第 537 號",
+    "court": "臺灣苗栗地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "被告應給付原告新臺幣116,595元，及自民國115年5月29日起至清償日止，按年息5％計算之利息。原告其餘之訴駁回。訴訟費用（除減縮部分外）由被告負擔50％，餘由原告負擔。本判決原告勝訴部分得假執行。但被告如以新臺幣116,595元為原告",
+    "amount": 116595,
+    "totalAward": 116595,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 116,595 元",
+    "source": "臺灣苗栗地方法院 115 年度 苗簡 字第 537 號",
+    "scrapedAt": "2026-10-25T07:12:42.929Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-115144",
+    "caseNo": "115 年度 竹小 字第 144 號",
+    "court": "臺灣新竹地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "被告應給付原告新臺幣（下同）43,025元，及自民國115年1月10日起至清償日止，按週年利率百分之5計算之利息。訴訟費用1,500元由被告負擔，及自本判決確定之翌日起至清償日止，加給按週年利率百分之5計算之利息。本判決得假執行。但被告如以",
+    "amount": 43025,
+    "totalAward": 43025,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 43,025 元",
+    "source": "臺灣新竹地方法院 115 年度 竹小 字第 144 號",
+    "scrapedAt": "2026-10-25T07:12:44.583Z"
+  },
+  {
+    "id": "tw-traffic_accident_civil_5y-115-115110",
+    "caseNo": "115 年度 簡上 字第 110 號",
+    "court": "臺灣橋頭地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "traffic_accident_civil_5y",
+    "facts": "上訴駁回。第二審訴訟費用由上訴人負擔。事實及理由一、按言詞辯論期日，當事人之一造不到場者，得依到場當事人之聲請，由其一造辯論而為判決，民事訴訟法第385條第1項前段定有明文。上訴人經合法通知，未於民國115年10月7日言詞辯論期日到場乙情，",
+    "amount": 300000,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "5 年內民事車禍 300,000 元",
+    "source": "臺灣橋頭地方法院 115 年度 簡上 字第 110 號",
+    "scrapedAt": "2026-10-25T07:12:48.449Z"
   }
 ]

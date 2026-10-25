@@ -542,7 +542,7 @@
   {
     "id": "tw-support_payment-114-11494",
     "caseNo": "114 年度 消債職聲免 字第 94 號",
-    "court": "CTDV（未知代碼）",
+    "court": "臺灣橋頭地方法院",
     "year": 2025,
     "category": "minor_injury",
     "chain": "support_payment",
@@ -554,7 +554,61 @@
       "defendant": 100
     },
     "gist": "撫養費 14,000 元",
-    "source": "CTDV（未知代碼） 114 年度 消債職聲免 字第 94 號",
+    "source": "臺灣橋頭地方法院 114 年度 消債職聲免 字第 94 號",
     "scrapedAt": "2026-07-17T06:55:45.421Z"
+  },
+  {
+    "id": "tw-support_payment-114-114132",
+    "caseNo": "114 年度 簡上 字第 132 號",
+    "court": "臺灣嘉義地方法院",
+    "year": 2025,
+    "category": "minor_injury",
+    "chain": "support_payment",
+    "facts": "上訴駁回。第二審訴訟費用及參加訴訟費用均由上訴人負擔。事實及理由壹、程序方面按就兩造之訴訟有法律上利害關係之第三人，為輔助一造起見，於該訴訟繫屬中，得為參加。民事訴訟法第58條第1項定有明文。查參加人明台產物保險股份有限公司台南分公司（下稱",
+    "amount": 1467570,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "撫養費 1,467,570 元",
+    "source": "臺灣嘉義地方法院 114 年度 簡上 字第 132 號",
+    "scrapedAt": "2026-10-25T07:07:29.264Z"
+  },
+  {
+    "id": "tw-support_payment-115-115190",
+    "caseNo": "115 年度 訴 字第 190 號",
+    "court": "臺灣士林地方法院",
+    "year": 2026,
+    "category": "minor_injury",
+    "chain": "support_payment",
+    "facts": "一、被告應給付原告新臺幣壹佰零捌萬元，及自民國一一四年六月二十五日起至清償日止，按週年利率百分之五計算之利息。二、訴訟費用由被告負擔。三、本判決第一項於原告以新臺幣參拾陸萬元為被告供擔保，得假執行，但被告如以新臺幣壹佰零捌萬元為原告預供擔保",
+    "amount": 130574,
+    "totalAward": 0,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "撫養費 130,574 元",
+    "source": "臺灣士林地方法院 115 年度 訴 字第 190 號",
+    "scrapedAt": "2026-10-25T07:07:31.313Z"
+  },
+  {
+    "id": "tw-support_payment-114-114169",
+    "caseNo": "114 年度 簡上 字第 169 號",
+    "court": "臺灣新北地方法院",
+    "year": 2025,
+    "category": "minor_injury",
+    "chain": "support_payment",
+    "facts": "原判決命上訴人崴立環保工程有限公司、旺達明實業有限公司與視同上訴人高庭輝連帶給付、不真正連帶給付被上訴人林哲民逾新臺幣207萬7,516元、被上訴人林哲祥逾新臺幣107萬0,040元、被上訴人林哲恩逾新臺幣864,815元、被上訴人林哲如逾",
+    "amount": 2732058,
+    "totalAward": 864815,
+    "ratio": {
+      "plaintiff": 0,
+      "defendant": 100
+    },
+    "gist": "撫養費 2,732,058 元",
+    "source": "臺灣新北地方法院 114 年度 簡上 字第 169 號",
+    "scrapedAt": "2026-10-25T07:07:48.001Z"
   }
 ]
