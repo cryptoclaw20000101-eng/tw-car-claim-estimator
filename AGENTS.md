@@ -87,8 +87,15 @@ UI 結果頁頂部永遠顯示這 3 條 + 完整免責聲明（見 `app/page.tsx
 
 ## §5 部署 / Cron
 
-- **scrape cron 入口**: `~/.hermes/profiles/hermes-telegram/scripts/scrape-judicial.sh`（symlink 到 `~/.hermes/scripts/scrape-judicial.sh`）
+- **scrape cron 入口**: `~/.hermes/profiles/hermes-telegram/scripts/scrape-judicial.sh`（**實體檔，非 symlink** — scheduler 會 canonicalize 路徑，symlink 指向 `~/.hermes/scripts/` 會被判 Blocked）
+- **cron job**: `bb12c1059c40`「司法院判例爬蟲（每 6 小時）」· `17 */6 * * *` · `no_agent=true` · `workdir=<project>`
+- **scrape build 產物在 `.scripts-build/`** — `pnpm scrape:build` / `report:build` 產出 `.scripts-build/scripts/*.js`，**不是** `scripts/*.js`
+  - 原因：`scripts/*.ts` 跨目錄 import `../lib/...` → tsc 推導 `rootDir = project root` → 舊 `outDir: "./"` 產物落到 `scripts/scripts/`（且被 gitignore 遮住 → 問題完全隱形）→ `node scripts/scrape-judgments.js` 永遠 MODULE_NOT_FOUND
+  - 正確範本：`scripts/law-cutoff.tsconfig.json`（outDir 指獨立目錄）
+- **`scripts/tsconfig.json` 必須關 `incremental`** — root tsconfig 開 `incremental: true`，tsbuildinfo 快取只記「.ts 沒變 → 不用重 emit」→ `.js` 被刪掉時 rebuild exit 0 但**產物不回來** → cron 的「缺檔就 rebuild」判斷永久失效
+- **cron script timeout 預設 120s，scrape 實跑需 8-12 分鐘** → `scrape-judicial.sh` 用背景執行（wrapper 秒回 + PID 防重疊），wrapper 只回報上一次結果（讀 `scrape-last-run.state`），飽和時 stdout 留空 → 不打擾
 - **不擅自填法院代碼** — 司法院 COURT_CODE 對照表由經紀人/工程師查證後才填，scrape 端用 `(未知代碼)` 標記
+- **已查證的對照寫進 `data/precedents/_court-resolution.json`**，scrape 完跑 `pnpm tsx scripts/apply-courts.ts` 批次套用（不是猜測，是套用已查證結果）
 - **scrape 報錯的 4xx 不重試、5xx+TypeError 重試 3 次**（500ms 指數退避，CLI `--retry N` 覆蓋）
 
 ---

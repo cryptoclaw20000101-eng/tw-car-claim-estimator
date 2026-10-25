@@ -149,8 +149,12 @@ describe('apply-courts 套用邏輯（v0.8.5+）', () => {
       // v0.18.x 從司法院加抓 153 件新 records → 剩 87 件未知代碼（threshold 70 改成 90 反映現實）
       // v0.27.7+ 從司法院加抓 + 清掉非車禍 records → 剩 94 件（threshold 90 改成 100 反映現實）
       // v0.27.8+ scrape:all 跑全部 chain 22 chains → 剩 107 件（threshold 100 改成 120 反映現實）
-      expect(totalUnknown).toBeLessThanOrEqual(120)
-      expect(totalUnknown).toBeGreaterThanOrEqual(40) // 不該歸 0（還有 17 個待查證代碼）
+      // v0.28.9+ scrape cron 重啟 + 21 chain × 6 pages 補抓 270 件 → apply-courts 套用已查證的
+      //   8 條對照（SCDV/KLDV/CTDV/ULDV/KSDM/ILDV/TYDM/TNHV）後 → 剩 116 件 / 22 個未查證代碼
+      //   （TCHM 15 / PTDV 14 / KSHV 12 / TCHV 11 / TPHV 9 / TCDM 9 / ...）
+      //   threshold 120 → 150：留 34 件 buffer 給下次 scrape，門檻不要剛好卡在現實上
+      expect(totalUnknown).toBeLessThanOrEqual(150)
+      expect(totalUnknown).toBeGreaterThanOrEqual(40) // 不該歸 0（還有 22 個待查證代碼）
     })
 
     it('(未知代碼) 標記格式守護：必為「XXDV（未知代碼）」或「XXDM（未知代碼）」等 4 字大寫', () => {
