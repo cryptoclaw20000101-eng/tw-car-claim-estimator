@@ -4,7 +4,27 @@
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "noEmit": false,
-    "outDir": "./"
+    // v0.28.9+：emit 產物改到獨立目錄 .scripts-build/（project root 下）
+    //
+    // 舊設定 outDir: "./" 會讓 tsc 依「輸入檔共同前綴」推導 rootDir：
+    //   - scripts/*.ts 只 import ../lib/... → common root = project root
+    //   - outDir "./" 相對 scripts/ → 產物落到 scripts/scripts/ + scripts/lib/
+    //   - package.json 卻寫 `node scripts/scrape-judgments.js` → 永遠 MODULE_NOT_FOUND
+    //   - 症狀：pnpm scrape:build exit 0 但 scripts/*.js 一個都沒出來
+    //
+    // 改法（比照 scripts/law-cutoff.tsconfig.json 的既有正確範本）：
+    //   outDir "../.scripts-build" → 產物 = .scripts-build/scripts/*.js + .scripts-build/lib/**
+    //   package.json 改成 `node .scripts-build/scripts/scrape-judgments.js`
+    "outDir": "../.scripts-build",
+    // v0.28.9+：關閉 incremental
+    //
+    // 為什麼關：root tsconfig 開了 incremental:true，tsc 會寫 tsbuildinfo 快取。
+    // 快取只記「.ts 沒變 → 不用重 emit」，所以當 .js 被刪掉（git clean / 手動 rm /
+    // build script 誤刪）而 .ts 沒動時，rebuild 會 skip emit → .js 永遠不回來。
+    // 這讓 cron 的「檔案不存在就 rebuild」判斷失效（rebuild 成功但檔案還是沒有）。
+    //
+    // scripts/ 只有 ~13 個檔案，非增量建置約 3 秒 → 沒必要冒這個坑。
+    "incremental": false
   },
   "include": ["**/*.ts"]
 }
