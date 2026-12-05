@@ -36,7 +36,9 @@ describe('estimate write origin policy', () => {
   })
 
   it('accepts an approved origin for save and delete', async () => {
-    vi.mocked(query).mockResolvedValue({ rows: [{ id: 'item' }], rowCount: 1 } as Awaited<ReturnType<typeof query>>)
+    vi.mocked(query)
+      .mockResolvedValueOnce({ command: 'INSERT', rowCount: 1, oid: 0, fields: [], rows: [{ id: 'item' }] })
+      .mockResolvedValueOnce({ command: 'DELETE', rowCount: 1, oid: 0, fields: [], rows: [] })
     expect((await save(site)).status).toBe(200)
     expect((await remove(site)).status).toBe(200)
     expect(vi.mocked(query).mock.calls[1][1]).toEqual(['item', 'user-1'])
