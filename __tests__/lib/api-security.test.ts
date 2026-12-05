@@ -94,6 +94,22 @@ describe('checkSameOrigin', () => {
     expect(checkSameOrigin(req)).toBe(true)
   })
 
+  it('checks browser site context when Origin is absent', () => {
+    expect(checkSameOrigin(makeReq({ 'sec-fetch-site': 'cross-site' }))).toBe(false)
+    expect(checkSameOrigin(makeReq({ 'sec-fetch-site': 'same-site' }))).toBe(false)
+    expect(checkSameOrigin(makeReq({ 'sec-fetch-site': 'same-origin' }))).toBe(true)
+  })
+
+  it('keeps the development origin out of the production defaults', () => {
+    vi.stubEnv('NODE_ENV', 'production')
+    vi.stubEnv('NEXT_PUBLIC_SITE_URL', 'https://claims.example')
+    try {
+      expect(checkSameOrigin(makeReq({ origin: 'http://localhost:3000' }))).toBe(false)
+    } finally {
+      vi.unstubAllEnvs()
+    }
+  })
+
   it('blocks POST with different origin (CSRF attack)', () => {
     const req = makeReq({ origin: 'http://evil.com' }, 'POST')
     expect(checkSameOrigin(req)).toBe(false)
