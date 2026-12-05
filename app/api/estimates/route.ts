@@ -12,6 +12,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { query } from '@/lib/db'
 import { getUserFromRequest } from '@/lib/auth'
+import { requireSameOrigin } from '@/lib/api-security'
 import type { ClaimInput, EstimationResult } from '@/lib/insurance/types'
 
 export const dynamic = 'force-dynamic'
@@ -47,6 +48,8 @@ export async function GET(req: NextRequest) {
 export async function POST(req: NextRequest) {
   const user = getUserFromRequest(req)
   if (!user) return NextResponse.json({ error: 'unauthorized' }, { status: 401 })
+  const denied = requireSameOrigin(req)
+  if (denied) return denied
   const { claimInput, result } = (await req.json()) as {
     claimInput?: ClaimInput
     result?: EstimationResult
