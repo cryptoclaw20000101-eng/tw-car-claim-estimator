@@ -60,10 +60,11 @@ export function rateLimitStatus(req: NextRequest, bucket: string = 'default') {
 
 /** 取得允許的 Origin 白名單 */
 function getAllowedOrigins(): string[] {
+  const productionOrigin = 'https://tw-car-claim-estimator-production.up.railway.app'
   return [
-    process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000',
-    'http://localhost:3000',
-    'https://tw-car-claim-estimator-production.up.railway.app',
+    process.env.NEXT_PUBLIC_SITE_URL || productionOrigin,
+    productionOrigin,
+    ...(process.env.NODE_ENV === 'production' ? [] : ['http://localhost:3000']),
   ]
 }
 
@@ -74,12 +75,11 @@ export function checkSameOrigin(req: NextRequest): boolean {
     return true
   }
   const origin = req.headers.get('origin')
-  // 同源請求（same-origin）不一定帶 Origin header
-  // 但瀏覽器 fetch / form submit 跨站會帶 Origin
-  // 同源 POST 不帶 Origin header (有些瀏覽器行為)
-  // → 寬鬆策略：無 Origin header 視為同源
   if (!origin) {
-    return true
+    // 部分同源請求和非瀏覽器客戶端不帶 Origin。瀏覽器若明示來自
+    // 不同來源（含相鄰子網域），則需要明確列入白名單的 Origin。
+    const site = req.headers.get('sec-fetch-site')
+    return site === null || site === 'same-origin' || site === 'none'
   }
   const allowed = getAllowedOrigins()
   return allowed.some((allowedOrigin) => {
@@ -94,6 +94,11 @@ export function checkSameOrigin(req: NextRequest): boolean {
 
 // ============ 整合 helper ============
 
+export function requireSameOrigin(req: NextRequest): NextResponse | null {
+  if (checkSameOrigin(req)) return null
+  return NextResponse.json({ error: '不允許的來源（CSRF 保護）' }, { status: 403 })
+}
+
 /** 完整守護：rate limit + same origin；不通過回 NextResponse 直接 return */
 export function apiGuard(req: NextRequest, options?: { bucket?: string }): NextResponse | null {
   if (!checkRateLimit(req, options?.bucket)) {
@@ -102,8 +107,5 @@ export function apiGuard(req: NextRequest, options?: { bucket?: string }): NextR
       { status: 429, headers: { 'Retry-After': '60' } },
     )
   }
-  if (!checkSameOrigin(req)) {
-    return NextResponse.json({ error: '不允許的來源（CSRF 保護）' }, { status: 403 })
-  }
-  return null // 通過守護
+  return requireSameOrigin(req)
 }

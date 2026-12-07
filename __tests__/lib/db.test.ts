@@ -1,4 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import type { PoolConfig } from 'pg'
 
 const pgMocks = vi.hoisted(() => {
   const query = vi.fn()
@@ -12,7 +13,7 @@ const pgMocks = vi.hoisted(() => {
     end,
     on,
     pool,
-    Pool: vi.fn(function MockPool() {
+    Pool: vi.fn<(config: PoolConfig) => typeof pool>(function MockPool() {
       return pool
     }),
   }
@@ -51,16 +52,31 @@ describe('database pool', () => {
     expect(pgMocks.on).toHaveBeenCalledWith('error', expect.any(Function))
   })
 
-  it('enables relaxed SSL for public database URLs', async () => {
-    process.env.DATABASE_URL = 'postgres://user:pass@example.com:5432/app'
+  it.each([
+    'postgres://user:pass@example.com:5432/app',
+    'postgres://localhost:pass@example.com/app?sslmode=disable',
+    'postgres://user:pass@localhost/app?host=database.example&ssl=no-verify',
+    'postgres://user:pass@postgres.railway.internal.example/app?sslmode=require',
+  ])('requires certificate and hostname verification for external connections', async (url) => {
+    process.env.DATABASE_URL = url
     pgMocks.connect.mockResolvedValue({ release: vi.fn() })
     const { getClient } = await import('@/lib/db')
     await expect(getClient()).resolves.toEqual(
       expect.objectContaining({ release: expect.any(Function) }),
     )
-    expect(pgMocks.Pool).toHaveBeenCalledWith(
-      expect.objectContaining({ ssl: { rejectUnauthorized: false } }),
-    )
+    const [opts] = pgMocks.Pool.mock.calls[0]
+    expect(new URL(opts.connectionString ?? '').searchParams.get('sslmode')).toBe('verify-full')
+  })
+
+  it('preserves the CA file and other connection options when enforcing external TLS', async () => {
+    process.env.DATABASE_URL = 'postgres://db.example/app?sslrootcert=%2Fcerts%2Fdb.pem&application_name=claims'
+    const db = await import('@/lib/db')
+    await db.getClient()
+    const [opts] = pgMocks.Pool.mock.calls[0]
+    const params = new URL(opts.connectionString ?? '').searchParams
+    expect(params.get('sslrootcert')).toBe('/certs/db.pem')
+    expect(params.get('application_name')).toBe('claims')
+    expect(params.get('sslmode')).toBe('verify-full')
   })
 
   it('closes and clears the pool safely', async () => {

@@ -60,6 +60,8 @@ pnpm build
 ```
 
 > 需要 Node.js 20+ 與 pnpm 10+。
+
+雲端案件儲存使用伺服器端的 `DATABASE_URL`。對外連線會驗證 PostgreSQL 的 TLS 憑證與主機名稱。使用私有憑證機構時，請將 CA 憑證掛載到伺服器，並在連線網址加上 `sslrootcert=/run/certs/postgres-ca.pem`。本機及 Railway 私網可沿用既有連線方式。
 >
 > 網站提供 sitemap、robots、OG image、Twitter card 與 apple icon 等 SEO 與分享中繼資料。
 

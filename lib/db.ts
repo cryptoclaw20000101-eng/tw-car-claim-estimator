@@ -18,6 +18,28 @@ import { Pool, type PoolClient, type QueryResult, type QueryResultRow } from 'pg
 
 let _pool: Pool | null = null
 
+function connectionOptions(connectionString: string) {
+  let url: URL
+  try {
+    url = new URL(connectionString)
+  } catch {
+    throw new Error('[db] DATABASE_URL 格式錯誤')
+  }
+  if (!['postgres:', 'postgresql:'].includes(url.protocol)) {
+    throw new Error('[db] DATABASE_URL 必須使用 postgres 或 postgresql')
+  }
+  // node-postgres also accepts a host in the query string (last value wins).
+  const host = (url.searchParams.getAll('host').at(-1) || url.hostname).toLowerCase()
+  const privateHost = ['localhost', '127.0.0.1', '[::1]', '::1'].includes(host) ||
+    host.endsWith('.railway.internal') || host.startsWith('/')
+  if (privateHost) return { connectionString, ssl: false as const }
+
+  // Set the mode in the URL itself. The driver parses URL options after Pool
+  // options; retaining sslrootcert/sslcert/sslkey also preserves private CAs and mTLS.
+  url.searchParams.set('sslmode', 'verify-full')
+  return { connectionString: url.toString() }
+}
+
 /**
  * 取得 pg.Pool singleton (lazy 初始化)
  */
@@ -30,13 +52,7 @@ function getPool(): Pool {
   }
 
   _pool = new Pool({
-    connectionString,
-    // Railway Postgres 內部網路不需要 SSL
-    // 但外部連線 (DATABASE_PUBLIC_URL) 需 ssl={rejectUnauthorized:false}
-    ssl:
-      connectionString.includes('railway.internal') || connectionString.includes('localhost')
-        ? false
-        : { rejectUnauthorized: false },
+    ...connectionOptions(connectionString),
     max: 10, // 連線池上限
     idleTimeoutMillis: 30_000,
     connectionTimeoutMillis: 5_000,
